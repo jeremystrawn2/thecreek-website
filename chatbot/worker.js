@@ -166,7 +166,7 @@ export default {
         return await handleFeedback(request, env, cors);
       }
       if (url.pathname === "/export" && request.method === "GET") {
-        return await handleExport(url, env);
+        return await handleExport(url, env, request);
       }
       if (url.pathname === "/" ) return new Response("Chat bot is running.", { headers: { "content-type": "text/plain" } });
       return json({ error: "Not found" }, 404, cors);
@@ -255,9 +255,10 @@ async function handleFeedback(request, env, cors) {
 }
 
 // Download all chats as a spreadsheet: https://<your-worker>/export?key=<ADMIN_KEY>
+// Scripts can send the key in an "x-admin-key" header instead.
 // Optional: &days=30 to limit to the last 30 days.
-async function handleExport(url, env) {
-  if (!env.ADMIN_KEY || url.searchParams.get("key") !== env.ADMIN_KEY) {
+async function handleExport(url, env, request) {
+  if (!env.ADMIN_KEY || (request.headers.get("x-admin-key") || url.searchParams.get("key")) !== env.ADMIN_KEY) {
     return new Response("Not allowed", { status: 403 });
   }
   const days = Math.min(parseInt(url.searchParams.get("days") || "3650", 10) || 3650, 3650);
