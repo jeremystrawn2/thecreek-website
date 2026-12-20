@@ -102,7 +102,7 @@ const KNOWLEDGE_BASE = `
 - HYROX: dedicated HYROX classes at 5:30 PM Monday through Thursday and 7:00 AM Friday, included in Community memberships at no extra fee. Trains running, SkiErg, sled push and pull, burpee broad jumps, rowing, farmers carries, sandbag lunges, wall balls and transitions.
 - Performance ($399/month): everything in Community Unlimited plus Personal Design (own program using the OPEX approach to assessment and design), nutrition coaching, a monthly strategy session, recovery access and accountability between sessions.
 - Health Hub / Longevity ($699/month, quarterly commitment): everything in Performance plus Health Hub assessments (body composition, VO2 max and resting metabolic rate testing), lifestyle coaching across the 8 Pillars of Health, mindset coaching, a personal health plan, and help reaching optional labs through our clinical partner (billed separately by them).
-- Mindset coaching: one-on-one with Jeremy Strawn (Enlifted Level 3) on focus, stress and habits. Starting at $120 for 75 minutes. Open to members and non-members. Start with a short discovery call, booked on the Mindset coaching page.
+- Mindset coaching: one-on-one with Jeremy Strawn (Enlifted Level 3) on focus, stress and habits. Starting at $120 a session. Open to members and non-members. Start with a short discovery call, booked on the Mindset coaching page.
 
 ## Memberships and prices
 All billed monthly. Every membership starts with a free week.
@@ -111,7 +111,7 @@ All billed monthly. Every membership starts with a free week.
 - Open Gym: $100/mo. 24/7 access outside class times. No coached classes.
 - Performance: $399/mo. Longevity: $699/mo, quarterly commitment.
 - 1:1 Personal Design is part of the Performance membership. Without a membership, working 1:1 with Jeremy is $199 a month.
-- Add-ons: mindset coaching from $120 for 75 minutes.
+- Add-ons: mindset coaching from $120 a session.
 - Single Health Hub services (no membership needed): InBody body composition scan $20. RMR and VO2 max testing are coming soon; no price yet, so send people to the Visit page to ask.
 - One-time Health Assessment without a membership: not offered as a set package yet; send people to the Visit page to ask.
 - Billing and check-ins run through PushPress. Members book classes in the PushPress app.
