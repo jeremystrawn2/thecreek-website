@@ -1,0 +1,4 @@
+# Cloudflare Pages redirects (path-only; domain redirects live in Cloudflare Rules).
+# Old ralstoncreekcf.com paths can be mapped here at launch, e.g.:
+# /pricing    /memberships/   301
+# /contact    /visit/         301
