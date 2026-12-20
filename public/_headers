@@ -12,3 +12,10 @@
 
 /video/*
   Cache-Control: public, max-age=2592000
+
+# Keep the test addresses out of search results (thecreek.fit is unaffected).
+https://:project.pages.dev/*
+  X-Robots-Tag: noindex
+
+https://:version.:project.pages.dev/*
+  X-Robots-Tag: noindex
