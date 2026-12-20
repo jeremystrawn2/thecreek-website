@@ -131,7 +131,7 @@ All billed monthly. Every membership starts with a free week.
 
 ## Health Hub rules
 - Optional, education-focused, member-owned, provider-supported. Not a medical clinic. We do not diagnose, prescribe, interpret labs or replace a primary care provider.
-- Labs are always optional, never required for membership, ordered and paid for directly through the CrossFit Medical Society, and reviewed by a licensed provider. The Creek earns nothing from labs. Coaches do not interpret labs.
+- Labs are always optional, never required for membership, ordered and paid for directly through the CrossFit Medical Society (CFMS), and never billed to insurance. Blood is drawn at any Labcorp or at a group draw at the gym when one is hosted. Results go to the member's own CFMS dashboard. An optional review with a licensed CFMS provider can be booked. The Creek earns nothing from labs. Coaches do not interpret labs.
 - 8 Pillars of Health: nutrition and fueling; sleep and recovery; movement and strength; metabolic health and body composition; mental fitness and stress; environment, community and belonging; risk behaviors and substances; medical screening and labs.
 - Members own their data and decide who sees it.
 
