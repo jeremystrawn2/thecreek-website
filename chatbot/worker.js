@@ -101,7 +101,7 @@ const KNOWLEDGE_BASE = `
 - CrossFit: hour-long coached classes. Warm-up, strength or skill piece, and a workout. Scaled for first-timers and competitors alike.
 - HYROX: dedicated HYROX classes at 5:30 PM Monday through Thursday and 7:00 AM Friday, included in Community memberships at no extra fee. Trains running, SkiErg, sled push and pull, burpee broad jumps, rowing, farmers carries, sandbag lunges, wall balls and transitions.
 - Performance ($399/month): everything in Community Unlimited plus Personal Design (own program using the OPEX approach to assessment and design), nutrition coaching, a monthly strategy session, recovery access and accountability between sessions.
-- Health Hub / Longevity ($699/month, quarterly commitment): everything in Performance plus Health Hub assessments (body composition, VO2 max and resting metabolic rate testing), lifestyle coaching across the 8 Pillars of Health, mindset coaching, a personal health plan, and help reaching optional labs through our clinical partner (billed separately by them).
+- Health Hub / Longevity ($699/month, quarterly commitment): everything in Performance plus Health Hub assessments (body composition, VO2 max and resting metabolic rate testing), lifestyle coaching across the 8 Pillars of Health, mindset coaching, a personal health plan, and help reaching optional labs through the CrossFit Medical Society (billed separately by them).
 - Mindset coaching: one-on-one with Jeremy Strawn (Enlifted Level 3) on focus, stress and habits. Starting at $120 a session. Open to members and non-members. Start with a short discovery call, booked on the Mindset coaching page.
 
 ## Memberships and prices
@@ -131,7 +131,7 @@ All billed monthly. Every membership starts with a free week.
 
 ## Health Hub rules
 - Optional, education-focused, member-owned, provider-supported. Not a medical clinic. We do not diagnose, prescribe, interpret labs or replace a primary care provider.
-- Labs are always optional, never required for membership, ordered and paid for directly through our clinical partner (Labcorp), and reviewed by a licensed provider. The Creek earns nothing from labs. Coaches do not interpret labs.
+- Labs are always optional, never required for membership, ordered and paid for directly through the CrossFit Medical Society, and reviewed by a licensed provider. The Creek earns nothing from labs. Coaches do not interpret labs.
 - 8 Pillars of Health: nutrition and fueling; sleep and recovery; movement and strength; metabolic health and body composition; mental fitness and stress; environment, community and belonging; risk behaviors and substances; medical screening and labs.
 - Members own their data and decide who sees it.
 
