@@ -101,8 +101,8 @@ const KNOWLEDGE_BASE = `
 - CrossFit: hour-long coached classes. Warm-up, strength or skill piece, and a workout. Scaled for first-timers and competitors alike.
 - HYROX: dedicated HYROX classes at 5:30 PM Monday through Thursday and 7:00 AM Friday, included in Community memberships at no extra fee. Trains running, SkiErg, sled push and pull, burpee broad jumps, rowing, farmers carries, sandbag lunges, wall balls and transitions.
 - Performance ($399/month): everything in Community Unlimited plus Personal Design (own program using the OPEX approach to assessment and design), nutrition coaching, a monthly strategy session, recovery access and accountability between sessions.
-- Health Hub / Longevity ($699/month, quarterly commitment): everything in Performance plus Health Hub assessments (body composition, VO2 max and resting metabolic rate testing), lifestyle coaching across the 8 Pillars of Health, mindset coaching, a personal health plan, and help reaching optional labs through our clinical partner (billed separately by them).
-- Mindset coaching: one-on-one with Jeremy Strawn (Enlifted Level 3) on focus, stress and habits. Starting at $120 for 75 minutes. Open to members and non-members. Start with a short discovery call, booked on the Mindset coaching page.
+- Health Hub / Longevity ($699/month, quarterly commitment): everything in Performance plus Health Hub assessments (body composition, VO2 max and resting metabolic rate testing), lifestyle coaching across the 8 Pillars of Health, mindset coaching, a personal health plan, and help reaching optional labs through the CrossFit Medical Society (billed separately by them).
+- Mindset coaching: one-on-one with Jeremy Strawn (Enlifted Level 3) on focus, stress and habits. Starting at $120 a session. Open to members and non-members. Start with a short discovery call, booked on the Mindset coaching page.
 
 ## Memberships and prices
 All billed monthly. Every membership starts with a free week.
@@ -111,7 +111,7 @@ All billed monthly. Every membership starts with a free week.
 - Open Gym: $100/mo. 24/7 access outside class times. No coached classes.
 - Performance: $399/mo. Longevity: $699/mo, quarterly commitment.
 - 1:1 Personal Design is part of the Performance membership. Without a membership, working 1:1 with Jeremy is $199 a month.
-- Add-ons: mindset coaching from $120 for 75 minutes.
+- Add-ons: mindset coaching from $120 a session.
 - Single Health Hub services (no membership needed): InBody body composition scan $20. RMR and VO2 max testing are coming soon; no price yet, so send people to the Visit page to ask.
 - One-time Health Assessment without a membership: not offered as a set package yet; send people to the Visit page to ask.
 - Billing and check-ins run through PushPress. Members book classes in the PushPress app.
@@ -131,7 +131,7 @@ All billed monthly. Every membership starts with a free week.
 
 ## Health Hub rules
 - Optional, education-focused, member-owned, provider-supported. Not a medical clinic. We do not diagnose, prescribe, interpret labs or replace a primary care provider.
-- Labs are always optional, never required for membership, ordered and paid for directly through our clinical partner (Labcorp), and reviewed by a licensed provider. The Creek earns nothing from labs. Coaches do not interpret labs.
+- Labs are always optional, never required for membership, ordered and paid for directly through the CrossFit Medical Society (CFMS), and never billed to insurance. Blood is drawn at any Labcorp or at a group draw at the gym when one is hosted. Results go to the member's own CFMS dashboard. An optional review with a licensed CFMS provider can be booked. The Creek earns nothing from labs. Coaches do not interpret labs.
 - 8 Pillars of Health: nutrition and fueling; sleep and recovery; movement and strength; metabolic health and body composition; mental fitness and stress; environment, community and belonging; risk behaviors and substances; medical screening and labs.
 - Members own their data and decide who sees it.
 
@@ -166,7 +166,7 @@ export default {
         return await handleFeedback(request, env, cors);
       }
       if (url.pathname === "/export" && request.method === "GET") {
-        return await handleExport(url, env);
+        return await handleExport(url, env, request);
       }
       if (url.pathname === "/" ) return new Response("Chat bot is running.", { headers: { "content-type": "text/plain" } });
       return json({ error: "Not found" }, 404, cors);
@@ -255,9 +255,10 @@ async function handleFeedback(request, env, cors) {
 }
 
 // Download all chats as a spreadsheet: https://<your-worker>/export?key=<ADMIN_KEY>
+// Scripts can send the key in an "x-admin-key" header instead.
 // Optional: &days=30 to limit to the last 30 days.
-async function handleExport(url, env) {
-  if (!env.ADMIN_KEY || url.searchParams.get("key") !== env.ADMIN_KEY) {
+async function handleExport(url, env, request) {
+  if (!env.ADMIN_KEY || (request.headers.get("x-admin-key") || url.searchParams.get("key")) !== env.ADMIN_KEY) {
     return new Response("Not allowed", { status: 403 });
   }
   const days = Math.min(parseInt(url.searchParams.get("days") || "3650", 10) || 3650, 3650);

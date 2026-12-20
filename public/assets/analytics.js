@@ -10,7 +10,7 @@
    With GTM, add a Custom Event trigger named free_week_lead.
    Without GTM, this file sends GA4 "generate_lead" and Meta "Lead" for it. */
 (function () {
-  var GTM_ID = "";        // e.g. "GTM-ABC1234"
+  var GTM_ID = "GTM-WK6XZ7H7"; // The Creek container (GA4 G-3DBQ7DQ9ES is set up inside it)
   var GA4_ID = "";        // e.g. "G-ABC123XYZ9" (only if not using GTM)
   var META_PIXEL_ID = ""; // e.g. "123456789012345" (only if not using GTM)
   var LIVE_HOSTS = ["thecreek.fit", "www.thecreek.fit"];
