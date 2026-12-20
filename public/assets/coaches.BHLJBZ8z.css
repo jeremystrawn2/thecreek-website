@@ -2,3 +2,6 @@
 
 .footer-brand[data-astro-cid-5hce7sga]{align-self:flex-start}.footer-brand[data-astro-cid-5hce7sga] img[data-astro-cid-5hce7sga]{width:56px;height:56px}.footer-brand[data-astro-cid-5hce7sga] .brand-name b{font-size:32px}.footer-brand[data-astro-cid-5hce7sga] .brand-name span{font-size:11px}
 .cfms-partner[data-astro-cid-5hce7sga]{display:flex;align-items:center;gap:20px;flex-wrap:wrap}.cfms-partner[data-astro-cid-5hce7sga] img[data-astro-cid-5hce7sga]{width:160px;height:auto;display:block}.cfms-partner[data-astro-cid-5hce7sga] p[data-astro-cid-5hce7sga]{margin:0;max-width:560px;font-size:14px;color:var(--on-black-2)}
+
+.tiles:has(>:nth-child(5)){grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr))}
+.tiles:has(>:nth-child(5)) .tile b{font-size:clamp(30px,2.7vw,40px)}
