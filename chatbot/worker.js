@@ -255,11 +255,10 @@ async function handleFeedback(request, env, cors) {
 }
 
 // Download all chats as a spreadsheet: https://<your-worker>/export?key=<ADMIN_KEY>
-// Scripts can send the key in an "x-admin-key" header instead of the address.
+// Scripts can send the key in an "x-admin-key" header instead.
 // Optional: &days=30 to limit to the last 30 days.
 async function handleExport(url, env, request) {
-  const key = (request && request.headers.get("x-admin-key")) || url.searchParams.get("key");
-  if (!env.ADMIN_KEY || key !== env.ADMIN_KEY) {
+  if (!env.ADMIN_KEY || (request.headers.get("x-admin-key") || url.searchParams.get("key")) !== env.ADMIN_KEY) {
     return new Response("Not allowed", { status: 403 });
   }
   const days = Math.min(parseInt(url.searchParams.get("days") || "3650", 10) || 3650, 3650);
