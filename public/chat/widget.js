@@ -1,6 +1,6 @@
 /* Ask The Creek chat bubble (from the Website Chat Bot Playbook). Loaded on every page with <script src=".../chat/widget.js" defer>. */
 (function () {
-  var WORKER_URL = ""; // <-- paste the Worker URL here (no slash at the end). Empty = preview mode, no real answers.
+  var WORKER_URL = "https://ask-the-creek.jeremy-3cb.workers.dev"; // the Cloudflare Worker (no slash at the end). Empty = preview mode, no real answers.
   var TITLE = "Ask The Creek";
   var SUBTITLE = "Quick answers about classes, memberships and more";
   var GREETING = "Hi! I can answer questions about The Creek: classes, memberships, the free week and more. What would you like to know?";

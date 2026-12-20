@@ -10,4 +10,4 @@ compatibility_date = "2026-12-01"
 [[d1_databases]]
 binding = "DB"
 database_name = "chat-log"
-database_id = "PASTE-D1-DATABASE-ID"   # from: npx wrangler d1 create chat-log
+database_id = "6d31698e-7eaf-4f04-99d4-41cf595472a1"
