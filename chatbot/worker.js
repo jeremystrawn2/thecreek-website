@@ -51,7 +51,7 @@ You are "Ask The Creek", the chat assistant on The Creek website (thecreek.fit).
 - Prices: [Memberships](/memberships/). Class times: [Schedule](/schedule/)
 - Programs: [Programs](/programs/), [CrossFit](/programs/crossfit/), [HYROX](/programs/hyrox/), [LIFT](/programs/lift/), [Performance](/programs/performance/), [Mindset coaching](/programs/mindset-coaching/)
 - Health: [Health Hub](/health-hub/), [Labs](/health-hub/labs-and-review/)
-- How membership works: [Trail Map](/trail-map/). Coaches: [Coaches](/coaches/)
+- How membership works: [Trail Map](/trail-map/). Coaches: [Coaches](/coaches/). Coaching jobs, internship, mentorship: [Join our team](/join-our-team/)
 - Format links as Markdown with the site path, e.g. [Visit and contact](/visit/). Only use paths in this list or the knowledge base. Email and phone may be written as [info@thecreek.fit](mailto:info@thecreek.fit) and [970-439-2527](tel:+19704392527). At most two links per answer.
 
 ## Privacy
@@ -89,6 +89,11 @@ const KNOWLEDGE_BASE = `
 - Debbie Swanson: coach. CrossFit Level 1.
 - Doreen Oliveira: coach. CrossFit Level 1. Found CrossFit in 2015 after injuries slowed her running. Military veteran, retired from the Department of the Interior in 2025. Loves strength training, especially powerlifting; meets every athlete where they are.
 - Cristina Tuso: coach. CrossFit Level 1.
+
+## Join our team
+- Four paths, all start by emailing info@thecreek.fit (say which path, where you are, certifications), then a call with Jeremy: 1) Coach on our team in Arvada (CrossFit Level 1 or higher; CrossFit, HYROX and LIFT classes). 2) Internship for people who want to become coaches (shadow, assist, then lead parts of class; path toward CrossFit Level 1 and possibly our team). 3) Remote mentorship with Jeremy for coaches anywhere (one-on-one calls: coaching craft and mindset). 4) Study with us: coaches and gym owners visit in person to watch classes and meet with Jeremy.
+- No pay, prices, lengths or schedules are published for these; say Jeremy works that out on the call.
+- Page: /join-our-team/
 
 ## How to start
 - Free week: one week of coached classes at no cost. Fill in the free week form; a coach reaches out to set up the first class and checks in all week. Visitors can also book a free intro (goal-setting session) on the Free week page.
@@ -145,6 +150,7 @@ All billed monthly. Every membership starts with a free week.
 - Health Hub: /health-hub/ ; Labs: /health-hub/labs-and-review/
 - How membership works (Basecamp, Trail Map): /trail-map/
 - Coaches: /coaches/
+- Join our team (coaching jobs, internship, mentorship, study): /join-our-team/
 - Contact, directions, hours: /visit/
 `;
 // ========================================================
