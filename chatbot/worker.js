@@ -91,7 +91,7 @@ const KNOWLEDGE_BASE = `
 - Cristina Tuso: coach. CrossFit Level 1.
 
 ## Join our team
-- Four paths, all start by emailing info@thecreek.fit (say which path, where you are, certifications), then a call with Jeremy: 1) Coach on our team in Arvada (CrossFit Level 1 or higher; CrossFit, HYROX and LIFT classes). 2) Internship for people who want to become coaches (shadow, assist, then lead parts of class; path toward CrossFit Level 1 and possibly our team). 3) Remote mentorship with Jeremy for coaches anywhere (one-on-one calls: coaching craft and mindset). 4) Study with us: coaches and gym owners visit in person to watch classes and meet with Jeremy.
+- Four paths, each followed by a call with Jeremy. For paths 1 and 2, fill out the application form on the Join our team page. For paths 3 and 4, email info@thecreek.fit. 1) Coach on our team in Arvada (current CF-L1 or higher, CPR and First Aid, and at least a year of coaching; CrossFit, HYROX and LIFT classes). 2) Internship for people who want to become coaches (can start shadowing before certification; a current CF-L1, CPR and First Aid are required before co-coaching; ends with a Certificate of Completion and a place on the substitute coach list; doesn't guarantee a job). 3) Remote mentorship with Jeremy for coaches anywhere (one-on-one calls: coaching craft and mindset). 4) Study with us: coaches and gym owners visit in person to watch classes and meet with Jeremy.
 - No pay, prices, lengths or schedules are published for these; say Jeremy works that out on the call.
 - Page: /join-our-team/
 
