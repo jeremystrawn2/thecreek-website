@@ -83,7 +83,7 @@ const KNOWLEDGE_BASE = `
 - Jeremy Strawn: owner and head coach. CrossFit Level 4, Enlifted Level 3 (mindset coaching).
 - Val Limbert: coach and member services. CrossFit Level 2.
 - Randy Martinez: coach. CrossFit Level 3, Barbell Rehab Method, TGC Level 1, working toward Enlifted Level 1. Started CrossFit in 2015 at MBS CrossFit, coaching since 2017. Once weighed nearly 240 pounds; believes fitness is a long game. Named Coach of the Year by Triple Crown Baseball. Loves time with his family and grandsons.
-- Kat Cirone: coach. CrossFit Level 3.
+- Kat Cirone: coach. CrossFit Level 3, USA Weightlifting Level 2, Autoimmune Paleo Certified Coach, M2 Performance Nutrition Certified Coach. Nationally competitive masters Olympic weightlifter and nutrition coach; especially loves coaching Olympic weightlifting.
 - Adam Foster: coach. CrossFit Level 2.
 - Amanda Carter: coach. CrossFit Level 2.
 - Debbie Swanson: coach. CrossFit Level 1.
