@@ -70,7 +70,7 @@ const KNOWLEDGE_BASE = `
 - The Creek Performance and Health Hub is home to Ralston Creek CrossFit, a licensed CrossFit affiliate in Arvada, Colorado.
 - Address: 6945 Indiana Ct, Suite 100, Arvada, CO 80007.
 - Legal name: MBS CrossFit II LLC DBA Ralston Creek CrossFit.
-- CrossFit is the foundation of everything at The Creek. HYROX, the Health Hub and mindset coaching build on it.
+- CrossFit is the foundation of everything at The Creek. HYROX, LIFT, the Health Hub and mindset coaching build on it.
 - History: the gym opened in December 2014 as MBS II. Jeremy Strawn joined as a coach in January 2015. In 2018 Jeremy bought Pat Burke's half and the gym became Ralston Creek CrossFit. In 2020 Jeremy bought the remaining 50% and became sole owner. In 2027 the gym becomes The Creek Performance and Health Hub, still Ralston Creek CrossFit at its core.
 - Staffed hours: Monday to Friday 5:00 AM to 6:30 PM; Saturday 8:00 AM to 10:30 AM. Closed Sunday.
 - Email: info@thecreek.fit. Phone: 970-439-2527.
@@ -105,7 +105,7 @@ const KNOWLEDGE_BASE = `
 ## Programs
 - CrossFit: hour-long coached classes. Warm-up, strength or skill piece, and a workout. Scaled for first-timers and competitors alike.
 - HYROX: dedicated HYROX classes at 5:30 PM Monday through Thursday and 7:00 AM Friday, included in Community memberships at no extra fee. Trains running, SkiErg, sled push and pull, burpee broad jumps, rowing, farmers carries, sandbag lunges, wall balls and transitions.
-- LIFT: functional bodybuilding class at 8:00 AM Monday through Friday, included in Community memberships at no extra fee. Strength and hypertrophy work: a main lift plus accessory work (single-arm and single-leg movements, tempo and controlled reps) aimed at building muscle and balancing out weaknesses and imbalances. Pairs well with CrossFit and HYROX. Page: [LIFT](/programs/lift/).
+- LIFT: functional bodybuilding class at 8:00 AM Monday through Friday, included in Community memberships at no extra fee. Strength and hypertrophy work: a main lift plus accessory work such as single-arm and single-leg movements and tempo reps, aimed at building muscle and balancing out weaknesses and imbalances. Pairs well with CrossFit and HYROX. Page: [LIFT](/programs/lift/).
 - Performance ($399/month): everything in Community Unlimited plus Personal Design (own program using the OPEX approach to assessment and design), nutrition coaching, a monthly strategy session, recovery access and accountability between sessions.
 - Health Hub / Longevity ($699/month, quarterly commitment): everything in Performance plus Health Hub assessments (body composition, VO2 max and resting metabolic rate testing), lifestyle coaching across the 8 Pillars of Health, mindset coaching, a personal health plan, and help reaching optional labs through the CrossFit Medical Society (billed separately by them).
 - Mindset coaching: one-on-one with Jeremy Strawn (Enlifted Level 3) on focus, stress and habits. Starting at $120 a session. Open to members and non-members. Start with a short discovery call, booked on the Mindset coaching page.
