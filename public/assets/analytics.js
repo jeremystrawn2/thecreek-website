@@ -7,7 +7,8 @@
    Option B: no GTM. Paste the GA4 ID and/or Meta pixel ID directly.
 
    Conversions: the thank-you page calls creekTrack("free_week_lead").
-   With GTM, add a Custom Event trigger named free_week_lead.
+   The Sports Teams thank-you page calls creekTrack("sports_team_lead").
+   With GTM, add a Custom Event trigger for each name.
    Without GTM, this file sends GA4 "generate_lead" and Meta "Lead" for it. */
 (function () {
   var GTM_ID = "GTM-WK6XZ7H7"; // The Creek container (GA4 G-3DBQ7DQ9ES is set up inside it)
@@ -25,7 +26,7 @@
     for (var k in params) evt[k] = params[k];
     window.dataLayer.push(evt);
     if (!live || !direct) return;
-    if (name === "free_week_lead" || name === "contact_lead") {
+    if (name === "free_week_lead" || name === "contact_lead" || name === "sports_team_lead") {
       if (window.gtag && GA4_ID) window.gtag("event", "generate_lead", params);
       if (window.fbq && META_PIXEL_ID) window.fbq("track", "Lead");
     }
