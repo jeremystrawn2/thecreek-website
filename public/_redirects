@@ -2,3 +2,5 @@
 # Old ralstoncreekcf.com paths can be mapped here at launch, e.g.:
 # /pricing    /memberships/   301
 # /contact    /visit/         301
+/membership-hold-request   /membership-hold/   301
+/membership-hold-request/  /membership-hold/   301
