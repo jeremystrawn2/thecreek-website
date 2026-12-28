@@ -64,19 +64,19 @@ You are "Ask The Creek", the chat assistant on The Creek website (thecreek.fit).
 `;
 
 const KNOWLEDGE_BASE = `
-# The Creek knowledge base (draft v3, Dec 19 2026)
+# The Creek knowledge base (v4, Dec 28 2026)
 
 ## About The Creek
 - The Creek Performance and Health Hub is home to Ralston Creek CrossFit, a licensed CrossFit affiliate in Arvada, Colorado.
 - Address: 6945 Indiana Ct, Suite 100, Arvada, CO 80007.
 - Legal name: MBS CrossFit II LLC DBA Ralston Creek CrossFit.
 - CrossFit is the foundation of everything at The Creek. HYROX, LIFT, the Health Hub and mindset coaching build on it.
-- History: the gym opened in December 2014 as MBS II. Jeremy Strawn joined as a coach in January 2015. In 2018 Jeremy bought Pat Burke's half and the gym became Ralston Creek CrossFit. In 2020 Jeremy bought the remaining 50% and became sole owner. In 2027 the gym becomes The Creek Performance and Health Hub, still Ralston Creek CrossFit at its core.
+- History: the gym opened in December 2014 as MBS II. Jeremy Strawn joined as a coach in January 2015. In 2018 Jeremy bought Pat Burke's half and the gym became Ralston Creek CrossFit. In 2020 Jeremy bought the remaining 50% and became sole owner. In 2027 the gym becomes The Creek Performance and Health Hub, still Ralston Creek CrossFit at its core. 2027 plan: new rates and Enlifted mindset coaching start January 1; Basecamp invites go out from January 5; the $50 annual equipment fee is charged January 15; new equipment arrives in March; bathrooms, paint, storage and community areas are updated through the year; the Health Hub opens in 2027.
 - Staffed hours: Monday to Friday 5:00 AM to 6:30 PM; Saturday 8:00 AM to 10:30 AM. Closed Sunday.
 - Email: info@thecreek.fit. Phone: 970-439-2527.
 - Parking: in front of our units, Suite 100 and Suite 200.
 - Amenities: one shower room with a single shower. A community room to store your things; no lockers. No childcare, but there is a kids room where kids are welcome to hang out, unattended, while parents work out.
-- Drop-ins: $25 per class for visiting athletes.
+- Drop-ins: $25 per class for visiting athletes, or book through ClassPass. Punch cards are good for three months.
 - Kids and teen classes: not offered yet; we're working on adding them.
 
 ## Coaches
@@ -106,25 +106,26 @@ const KNOWLEDGE_BASE = `
 - CrossFit: hour-long coached classes. Warm-up, strength or skill piece, and a workout. Scaled for first-timers and competitors alike.
 - HYROX: dedicated HYROX classes at 5:30 PM Monday through Thursday and 7:00 AM Friday, included in Community memberships at no extra fee. Trains running, SkiErg, sled push and pull, burpee broad jumps, rowing, farmers carries, sandbag lunges, wall balls and transitions.
 - LIFT: functional bodybuilding class at 8:00 AM Monday through Friday, included in Community memberships at no extra fee. Strength and hypertrophy work: a main lift plus accessory work such as single-arm and single-leg movements and tempo reps, aimed at building muscle and balancing out weaknesses and imbalances. Pairs well with CrossFit and HYROX. Page: [LIFT](/programs/lift/).
-- Performance ($399/month): everything in Community Unlimited plus Personal Design (own program using the OPEX approach to assessment and design), nutrition coaching, a monthly strategy session, recovery access and accountability between sessions.
+- Performance ($399/month, 3-month commitment): everything in Community Unlimited plus Personal Design (own program using the OPEX approach to assessment and design), nutrition coaching, a monthly strategy session, recovery access and accountability between sessions.
 - Health Hub / Longevity ($699/month, quarterly commitment): everything in Performance plus Health Hub assessments (body composition, VO2 max and resting metabolic rate testing), lifestyle coaching across the 8 Pillars of Health, mindset coaching, a personal health plan, and help reaching optional labs through the CrossFit Medical Society (billed separately by them).
+- Executive ($1,299/month, 3-month commitment): everything in Longevity plus weekly coaching, priority support, physician collaboration and a team adjusting your fitness, nutrition, recovery and lifestyle as you go.
 - Mindset coaching: one-on-one with Jeremy Strawn (Enlifted Level 3) on focus, stress and habits. Starting at $120 a session. Open to members and non-members. Start with a short discovery call, booked on the Mindset coaching page.
 
 ## Memberships and prices
 All billed monthly. Every membership starts with a free week.
 - Community 12 classes a month: $180/mo with 12-month commitment, $195/mo with 6-month, $210/mo month to month. 12 coached classes a month (CrossFit, HYROX or LIFT), Basecamp and Trail Map.
 - Community Unlimited: $200/mo with 12-month commitment, $215/mo with 6-month, $230/mo month to month. Unlimited coached classes (CrossFit, HYROX and LIFT), 24/7 open gym outside class times, monthly InBody check-in, the full course library, Basecamp and Trail Map.
-- Open Gym: $100/mo. 24/7 access outside class times. No coached classes.
-- Performance: $399/mo. Longevity: $699/mo, quarterly commitment.
+- Open Gym: $75/mo with 12-month commitment, $85/mo with 6-month, $100/mo month to month. 24/7 access outside class times. No coached classes.
+- Performance: $399/mo, 3-month commitment. Longevity: $699/mo, 3-month commitment. Executive: $1,299/mo, 3-month commitment.
 - 1:1 Personal Design is part of the Performance membership. Without a membership, working 1:1 with Jeremy is $199 a month.
 - Add-ons: mindset coaching from $120 a session.
 - Single Health Hub services (no membership needed): InBody body composition scan $20. RMR and VO2 max testing are coming soon; no price yet, so send people to the Visit page to ask.
 - One-time Health Assessment without a membership: not offered as a set package yet; send people to the Visit page to ask.
 - Billing and check-ins run through PushPress. Members book classes in the PushPress app.
-- No sign-up or initiation fee.
-- Month-to-month memberships need 30 days' notice to cancel.
-- Holds: allowed on commitment memberships (12-month: up to 8 weeks per contract; 6-month: up to 4 weeks). Holds are taken in full weeks, request at least 10 days ahead (otherwise a $25 late hold fee). A hold pushes the renewal date out by the hold length. Members email info@thecreek.fit to request a hold or cancellation; we send them the request form.
-- Discounts: military, first responders and family get $20 off any membership.
+- No sign-up or initiation fee. A $50 annual equipment fee is charged on every active membership each January 15.
+- Cancellations need 30 days' notice. All memberships renew automatically at the end of the term; to stop a renewal, submit the cancellation form 30 days before the term ends. Leaving a 6- or 12-month term early means paying the difference from the month-to-month rate for each month as a member.
+- Holds: allowed on commitment memberships (12-month: up to 8 weeks per contract; 6-month: up to 4 weeks; no holds on month-to-month). Holds are taken in full weeks, request at least 10 days ahead (otherwise a $25 late hold fee). A hold pushes the renewal date out by the hold length. Members email info@thecreek.fit to request a hold or cancellation; we send them the request form.
+- Discounts: $20 off any membership for military, first responders and their families.
 - HSA/FSA: members can use HSA/FSA funds for memberships and the Health Hub through TrueMed. There's a one-time $30 fee for a letter of medical necessity. We don't take HSA/FSA cards at the gym: pay as normal and get reimbursed once a year. Details and the qualify link are on the HSA/FSA page.
 - Open gym members get in with Hybrid AF access, 24/7 outside class times.
 
