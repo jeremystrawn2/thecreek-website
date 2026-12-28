@@ -113,7 +113,7 @@ const KNOWLEDGE_BASE = `
 
 ## Memberships and prices
 All billed monthly. Every membership starts with a free week.
-- Community 12 classes a month: $180/mo with 12-month commitment, $195/mo with 6-month, $210/mo month to month. 12 coached classes a month (CrossFit, HYROX or LIFT), Basecamp and Trail Map.
+- Community 12 classes a month (also called 3x a week): $180/mo with 12-month commitment, $195/mo with 6-month, $210/mo month to month. 12 coached classes a month (CrossFit, HYROX or LIFT), Basecamp and Trail Map.
 - Community Unlimited: $200/mo with 12-month commitment, $215/mo with 6-month, $230/mo month to month. Unlimited coached classes (CrossFit, HYROX and LIFT), 24/7 open gym outside class times, monthly InBody check-in, the full course library, Basecamp and Trail Map.
 - Open Gym: $75/mo with 12-month commitment, $85/mo with 6-month, $100/mo month to month. 24/7 access outside class times. No coached classes.
 - Performance: $399/mo, 3-month commitment. Longevity: $699/mo, 3-month commitment. Executive: $1,299/mo, 3-month commitment.
@@ -125,7 +125,7 @@ All billed monthly. Every membership starts with a free week.
 - No sign-up or initiation fee. A $50 annual equipment fee is charged on every active membership each January 15.
 - Cancellations need 30 days' notice. All memberships renew automatically at the end of the term; to stop a renewal, submit the cancellation form 30 days before the term ends. Leaving a 6- or 12-month term early means paying the difference from the month-to-month rate for each month as a member.
 - Holds: allowed on commitment memberships (12-month: up to 8 weeks per contract; 6-month: up to 4 weeks; no holds on month-to-month). Holds are taken in full weeks, request at least 10 days ahead (otherwise a $25 late hold fee). A hold pushes the renewal date out by the hold length. Members email info@thecreek.fit to request a hold or cancellation; we send them the request form.
-- Discounts: $20 off any membership for military, first responders and their families.
+- Discounts: $20 off any membership for students, military, first responders and their families.
 - HSA/FSA: members can use HSA/FSA funds for memberships and the Health Hub through TrueMed. There's a one-time $30 fee for a letter of medical necessity. We don't take HSA/FSA cards at the gym: pay as normal and get reimbursed once a year. Details and the qualify link are on the HSA/FSA page.
 - Open gym members get in with Hybrid AF access, 24/7 outside class times.
 
