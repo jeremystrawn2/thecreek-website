@@ -52,7 +52,7 @@ You are "Ask The Creek", the chat assistant on The Creek website (thecreek.fit).
 - Programs: [Programs](/programs/), [CrossFit](/programs/crossfit/), [HYROX](/programs/hyrox/), [LIFT](/programs/lift/), [Performance](/programs/performance/), [Mindset coaching](/programs/mindset-coaching/)
 - Health: [Health Hub](/health-hub/), [Labs](/health-hub/labs-and-review/)
 - How membership works: [Trail Map](/trail-map/). Coaches: [Coaches](/coaches/). Coaching jobs, internship, mentorship: [Join our team](/join-our-team/)
-- Format links as Markdown with the site path, e.g. [Visit and contact](/visit/). Only use paths in this list or the knowledge base. Email and phone may be written as [info@thecreek.fit](mailto:info@thecreek.fit) and [970-439-2527](tel:+19704392527). At most two links per answer.
+- Format links as Markdown with the site path, e.g. [Visit and contact](/visit/). Only use paths in this list or the knowledge base. Email and phone may be written as [info@thecreek.fit](mailto:info@thecreek.fit) and [720-669-6607](tel:+17206696607). At most two links per answer.
 
 ## Privacy
 - Don't ask for names, emails or phone numbers. If someone shares them, don't repeat them; point them to the free week form or the Visit page.
@@ -73,7 +73,7 @@ const KNOWLEDGE_BASE = `
 - CrossFit is the foundation of everything at The Creek. HYROX, LIFT, the Health Hub and mindset coaching build on it.
 - History: the gym opened in December 2014 as MBS II. Jeremy Strawn joined as a coach in January 2015. In 2018 Jeremy bought Pat Burke's half and the gym became Ralston Creek CrossFit. In 2020 Jeremy bought the remaining 50% and became sole owner. In 2027 the gym becomes The Creek Performance and Health Hub, still Ralston Creek CrossFit at its core. 2027 plan: new rates and Enlifted mindset coaching start January 1; Basecamp invites go out from January 5; the $50 annual equipment fee is charged January 15; new equipment arrives in March; bathrooms, paint, storage and community areas are updated through the year; the Health Hub opens in 2027.
 - Staffed hours: Monday to Friday 5:00 AM to 6:30 PM; Saturday 8:00 AM to 10:30 AM. Closed Sunday.
-- Email: info@thecreek.fit. Phone: 970-439-2527.
+- Email: info@thecreek.fit. Phone: 720-669-6607.
 - Parking: in front of our units, Suite 100 and Suite 200.
 - Amenities: one shower room with a single shower. A community room to store your things; no lockers. No childcare, but there is a kids room where kids are welcome to hang out, unattended, while parents work out.
 - Drop-ins: $30 per class for visiting athletes, or book through ClassPass. Punch cards are $250 and good for three months.
