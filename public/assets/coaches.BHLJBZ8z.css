@@ -5,3 +5,10 @@
 
 .tiles:has(>:nth-child(5)){grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr))}
 .tiles:has(>:nth-child(5)) .tile b{font-size:clamp(30px,2.7vw,40px)}
+/* Header and footer: 44px tap areas on phones and tablets, and visible press feedback */
+.nav-links[data-astro-cid-5hce7sga],.menu-panel[data-astro-cid-5hce7sga] .nav-links[data-astro-cid-5hce7sga]{gap:8px}
+.brand[data-astro-cid-5hce7sga]{min-height:44px}
+.btn:active{transform:scale(.98)}
+@media (max-width: 1024px),(pointer: coarse){.footer-cols[data-astro-cid-5hce7sga] a[data-astro-cid-5hce7sga],.legal[data-astro-cid-5hce7sga] a[data-astro-cid-5hce7sga]{display:inline-flex;align-items:center;min-height:44px;min-width:44px;padding:0}
+.footer-cols[data-astro-cid-5hce7sga] ul[data-astro-cid-5hce7sga]{gap:0}
+}
