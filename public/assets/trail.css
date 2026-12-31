@@ -1,0 +1,74 @@
+/* Trail lines that draw as you scroll. Used with assets/trail.js on lists marked data-trail.
+   Without the script, or with reduced motion, every line shows fully drawn. */
+#main [data-trail]{position:relative;--ln:var(--cobalt);--off:var(--white)}
+#main [data-trail].dark,#main .on-dark [data-trail]{--ln:var(--cobalt-tint);--off:var(--black)}
+#main [data-trail]>li{border-top:0}
+#main [data-trail]:before,#main [data-trail]:after{content:"";position:absolute;pointer-events:none}
+#main [data-trail]:after{opacity:.3}
+
+/* Laptop: one row, the line runs left to right */
+@media (min-width:1000px){
+#main [data-trail]:not(.course){grid-template-columns:repeat(var(--n),minmax(0,1fr))}
+#main [data-trail]:not(.course)>li{border-top:3px solid transparent}
+#main [data-trail]:before,#main [data-trail]:after{left:0;right:0;top:0;border-top:3px dashed var(--ln)}
+/* "flag" lists finish at the last marker */
+#main [data-trail=flag]:before,#main [data-trail=flag]:after{right:calc((100% - (var(--n) - 1)*28px)/var(--n))}
+#main [data-trail].draws:before{clip-path:inset(0 calc(100% - var(--drawn,0px)) 0 0);transition:clip-path .25s ease-out}
+}
+/* Phone and tablet: one column, the line runs down the left side */
+@media (max-width:999px){
+#main [data-trail]{grid-template-columns:minmax(0,1fr);gap:0}
+#main [data-trail]>li{padding:0 0 44px 44px}
+#main [data-trail]>li:last-child{padding-bottom:0;grid-column:auto}
+#main [data-trail]:before,#main [data-trail]:after{left:9px;top:10px;bottom:0;border-left:3px dashed var(--ln)}
+#main [data-trail=peak]>li:last-child{padding-bottom:34px}
+#main [data-trail].draws:before{clip-path:inset(0 0 calc(100% - var(--drawn,0px)) 0);transition:clip-path .25s ease-out}
+#main [data-trail] .dot,#main [data-trail]>li:before{top:0}
+#main .steps[data-trail]>li:last-child:after{left:-2px;right:auto;top:auto;bottom:0}
+}
+/* Markers sit above the line and light up when it arrives */
+#main [data-trail] .dot,#main [data-trail]>li:before{z-index:1;transition:background-color .3s ease .12s,border-color .3s ease .12s,filter .3s ease .12s,transform .3s ease .12s}
+#main [data-trail].draws>li:not(.lit) .dot:not(.flag),#main [data-trail].draws>li:not(.lit):before{background-color:var(--off);transform:scale(.8)}
+#main [data-trail].draws>li:not(.lit) .dot.flag{transform:scale(.8);filter:grayscale(1)}
+#main .story[data-trail] .yr,#main .steps[data-trail] .num{transition:opacity .35s ease .12s}
+#main .story[data-trail].draws>li:not(.lit) .yr,#main .steps[data-trail].draws>li:not(.lit) .num{opacity:.6}
+#main .steps[data-trail]>li:last-child:after{transition:opacity .3s ease .12s}
+#main .steps[data-trail].draws:not(.done)>li:last-child:after{opacity:.35}
+
+/* Coach levels: cards climb into place, Level 4 last */
+#main .levels.climbs>li{opacity:0;transform:translateY(70px)}
+#main .levels.climbs>li.up{opacity:1;transform:none;transition:opacity .5s ease,transform .7s cubic-bezier(.2,.8,.3,1)}
+
+/* HYROX race course */
+#main .course-wrap{position:relative}
+#main .course{list-style:none;margin:0;padding:0;display:grid}
+#main .course>li{position:relative;display:flex;flex-direction:column;gap:8px}
+#main .course .pin{position:absolute;left:0;z-index:1;width:40px;height:40px;border-radius:50%;display:grid;place-items:center;background:var(--cobalt);border:3px solid var(--white);color:var(--white);font:800 20px/1 var(--head);transition:background-color .3s ease .12s,border-color .3s ease .12s,transform .3s ease .12s}
+#main .course.draws>li:not(.lit) .pin{background-color:var(--black);border-color:#6f7cb5;transform:scale(.84)}
+#main .course .run{font:800 18px/1 var(--head);letter-spacing:1px;text-transform:uppercase;color:var(--cobalt-tint)}
+#main .course h3{font-size:clamp(30px,2.8vw,38px)}
+#main .course p{margin:0;color:var(--on-black-2);font-size:16px}
+#main .course>li:before{display:none}
+#main .course-line{display:none}
+@media (min-width:1000px){
+#main .course{grid-template-columns:repeat(4,minmax(0,1fr));gap:72px 32px;grid-auto-rows:1fr;padding-right:48px}
+#main .course>li{padding-top:44px}
+#main .course .pin{top:-20px}
+/* The second row runs back the other way, like the turn on a course */
+#main .course>li:nth-child(5){grid-area:2/4}
+#main .course>li:nth-child(6){grid-area:2/3}
+#main .course>li:nth-child(7){grid-area:2/2}
+#main .course>li:nth-child(8){grid-area:2/1}
+#main .course:before,#main .course:after{top:0;left:20px;right:0;height:auto;border:3px dashed var(--ln);border-left:0;border-radius:0 60px 60px 0;bottom:auto;height:calc((100% + 72px)/2)}
+#main .course.has-line:before,#main .course.has-line:after{display:none}
+#main .course-line{position:absolute;inset:0;width:100%;height:100%;overflow:visible;pointer-events:none;display:block}
+}
+@media (max-width:999px){
+#main .course>li{padding:0 0 36px 60px;min-height:40px}
+#main .course .pin{top:0}
+#main .course:before,#main .course:after{left:19px;top:20px}
+}
+
+/* Top photo line stays clear of the headline */
+@media (max-width:1279px){#main .hero-route.clear{display:none}}
+@media (min-width:1280px){#main .hero-route.clear{width:19vw;max-width:380px;top:18%}#main .hero-route.clear text{font-size:46px;letter-spacing:2px}#main .hero-route.clear>path{stroke-width:7}}
