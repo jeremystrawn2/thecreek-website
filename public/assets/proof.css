@@ -1,0 +1,25 @@
+/* Google rating, member reviews, color photo rows and the first-class section */
+#main .photo.color img{filter:none}
+#main .rating{display:inline-flex;flex-wrap:wrap;align-items:center;gap:6px 12px;min-height:44px;align-self:flex-start;color:inherit;font-weight:700;font-size:17px;text-decoration:none}
+#main .rating .stars{display:inline-flex;gap:3px;color:#FFC233}
+#main .rating .stars svg{width:20px;height:20px;fill:currentColor}
+#main .on-light .stars{color:#B45F00}
+#main .rating u{text-decoration-thickness:1px;text-underline-offset:4px}
+#main .rating:hover u{text-decoration-thickness:3px}
+#main .reviews{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));margin:0}
+#main .review{margin:0;padding:28px;border-radius:var(--r);background:var(--white);border:2px dashed var(--cobalt);display:flex;flex-direction:column;gap:18px;justify-content:space-between}
+#main .review blockquote{margin:0;font-size:20px;line-height:1.4;font-weight:700;color:var(--black)}
+#main .review figcaption{font-size:15px;color:var(--ink-2)}
+#main .reviews.stacked{grid-template-columns:1fr}
+#main .photo-row{display:grid;gap:16px;grid-template-columns:repeat(3,minmax(0,1fr));padding-bottom:112px}
+#main .photo-row .photo{aspect-ratio:3/2}
+#main .first-class{list-style:none;margin:0;padding:0;display:grid;gap:28px}
+#main .first-class li{border-top:2px solid var(--black);padding-top:18px;display:grid;gap:8px}
+#main .first-class h3{font-size:30px}
+#main .first-class p{margin:0}
+@media (max-width:700px){
+#main .photo-row{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:80px}
+#main .photo-row .photo{flex:0 0 82%;scroll-snap-align:start}
+}
+#main #form .small a{color:var(--cobalt-tint);display:inline-flex;align-items:center;min-height:44px}
+@media (max-width:700px){#main .reviews.stacked{display:none}}
