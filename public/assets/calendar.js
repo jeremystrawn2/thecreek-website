@@ -3,8 +3,24 @@
 (function () {
   var ZONE = 'America/Denver', LIST_SIZE = 8;
   var LABELS = { event: 'Event', workshop: 'Workshop', schedule: 'Schedule change' };
+  var PLURALS = { event: 'events', workshop: 'workshops', schedule: 'schedule changes' };
   var $ = function (id) { return document.getElementById(id); };
-  var data = null, showAll = false, month = null, picked = null;
+  var data = null, showAll = false, month = null, picked = null, off = readOff();
+
+  // Categories the visitor turned off. Remembered on this device only.
+  function readOff() {
+    try { return (JSON.parse(localStorage.getItem('calendar-off')) || []).filter(function (t) { return LABELS[t]; }); } catch (e) { return []; }
+  }
+  function setOff(list) {
+    off = list;
+    try { localStorage.setItem('calendar-off', JSON.stringify(off)); } catch (e) { /* private browsing: works until the page closes */ }
+    showAll = false;
+    drawFilters(); drawList(); drawMonth();
+  }
+  function shown(e) { return off.indexOf(e.type) < 0; }
+  function drawFilters() {
+    document.querySelectorAll('.cal-filter').forEach(function (b) { b.setAttribute('aria-pressed', String(off.indexOf(b.dataset.type) < 0)); });
+  }
 
   function el(tag, cls, text) {
     var n = document.createElement(tag);
@@ -85,21 +101,27 @@
     return li;
   }
 
-  function message(title, text, retry) {
+  function message(title, text, label, action) {
     var box = el('div', 'cal-status');
     box.appendChild(el('h3', '', title));
     box.appendChild(el('p', '', text));
-    if (retry) {
-      var b = el('button', 'btn btn-outline', 'Try again');
-      b.type = 'button'; b.addEventListener('click', load);
+    if (label) {
+      var b = el('button', 'btn btn-outline', label);
+      b.type = 'button'; b.addEventListener('click', action);
       box.appendChild(b);
     }
     $('cal-coming').replaceChildren(box);
   }
 
   function drawList() {
-    var coming = data.events.filter(function (e) { return !isOver(e); });
-    if (!coming.length) { message('Nothing coming up', 'There are no events or schedule changes on the calendar right now. Book your classes in the PushPress app.'); }
+    var all = data.events.filter(function (e) { return !isOver(e); }), coming = all.filter(shown);
+    if (all.length && !coming.length) {
+      var on = Object.keys(PLURALS).filter(function (t) { return off.indexOf(t) < 0; }).map(function (t) { return PLURALS[t]; });
+      message(on.length ? 'No ' + on.join(' or ') + ' coming up' : 'Everything is turned off',
+        on.length ? 'Other things are on the calendar. Turn a category back on to see them.' : 'Turn on at least one category to see what\'s coming up.',
+        'Show everything', function () { setOff([]); document.querySelector('.cal-filter').focus(); });
+    }
+    else if (!coming.length) { message('Nothing coming up', 'There are no events or schedule changes on the calendar right now. Book your classes in the PushPress app.'); }
     else {
       var ul = el('ul', 'cal-list');
       coming.slice(0, showAll ? coming.length : LIST_SIZE).forEach(function (e) { ul.appendChild(card(e)); });
@@ -120,7 +142,7 @@
     }
   }
 
-  function onDay(day) { return data.events.filter(function (e) { return e.firstDay <= day && e.lastDay >= day; }); }
+  function onDay(day) { return data.events.filter(function (e) { return shown(e) && e.firstDay <= day && e.lastDay >= day; }); }
 
   function drawMonth() {
     var y = Number(month.slice(0, 4)), m = Number(month.slice(5)), count = new Date(Date.UTC(y, m, 0)).getUTCDate();
@@ -156,6 +178,7 @@
         td.appendChild(cell);
       })(month + '-' + String(n).padStart(2, '0'));
     }
+    if (picked && !onDay(picked).length) picked = null;
     var box = $('cal-picked');
     box.replaceChildren();
     if (picked) {
@@ -169,7 +192,7 @@
 
   function load() {
     $('cal-coming').replaceChildren(el('p', 'muted', 'Loading the calendar…'));
-    $('cal-month-section').hidden = true;
+    $('cal-month-section').hidden = $('cal-filters').hidden = true;
     fetch('/api/calendar').then(function (r) {
       if (!r.ok) throw new Error('calendar ' + r.status);
       return r.json();
@@ -182,15 +205,21 @@
       if (next && next.firstDay.slice(0, 7) > month) month = next.firstDay.slice(0, 7);
       if (month < data.from.slice(0, 7) || month > data.to.slice(0, 7)) month = data.from.slice(0, 7);
       picked = null;
-      drawList(); drawMonth();
-      $('cal-month-section').hidden = false;
+      drawFilters(); drawList(); drawMonth();
+      $('cal-month-section').hidden = $('cal-filters').hidden = false;
     }).catch(function (err) {
       console.error(err);
-      message('We can\'t load the calendar right now', 'Try again in a few minutes. Class times are in the PushPress app, or call us at 720-669-6607.', true);
+      message('We can\'t load the calendar right now', 'Try again in a few minutes. Class times are in the PushPress app, or call us at 720-669-6607.', 'Try again', load);
     });
   }
 
   $('cal-prev').addEventListener('click', function () { move(-1); });
   $('cal-next').addEventListener('click', function () { move(1); });
+  document.querySelectorAll('.cal-filter').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var t = b.dataset.type;
+      setOff(off.indexOf(t) < 0 ? off.concat(t) : off.filter(function (x) { return x !== t; }));
+    });
+  });
   load();
 })();
