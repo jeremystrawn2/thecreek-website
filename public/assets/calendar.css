@@ -17,6 +17,7 @@
 #main .cal-tags{display:flex;flex-wrap:wrap;gap:8px}
 #main .cal-label{display:inline-flex;align-items:center;gap:8px;padding:6px 12px;border-radius:999px;font-size:14px;font-weight:700;line-height:1.2;color:var(--white);background:var(--cobalt)}
 #main .cal-label.workshop{background:var(--black)}
+#main .cal-label.training{background:#0B7046}
 #main .cal-label.schedule{background:#A85500}
 #main .cal-label.now{background:var(--white);color:var(--black);box-shadow:inset 0 0 0 2px var(--black)}
 #main button.btn-outline:not(:hover){background:none}
@@ -42,6 +43,7 @@
 #main .today .cal-num{background:var(--cobalt);color:var(--white);font-weight:700}
 #main .cal-chip{display:block;width:100%;padding:3px 6px;border-radius:5px;font-size:13px;line-height:1.25;color:var(--white);background:var(--cobalt);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 #main .cal-chip.workshop{background:var(--black)}
+#main .cal-chip.training{background:#0B7046}
 #main .cal-chip.schedule{background:#A85500}
 #main .cal-extra{font-size:13px}
 #main .cal-filters{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:32px}
@@ -49,6 +51,7 @@
 #main .cal-filters-h{font-weight:700;margin-right:4px}
 #main .cal-filter{--c:var(--cobalt);display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:8px 18px 8px 14px;border:2px solid var(--c);border-radius:999px;background:var(--c);color:var(--white);font:700 16px/1.2 var(--body);cursor:pointer}
 #main .cal-filter.workshop{--c:var(--black)}
+#main .cal-filter.training{--c:#0B7046}
 #main .cal-filter.schedule{--c:#A85500}
 #main .cal-filter svg{width:16px;height:16px;flex:none}
 #main .cal-filter[aria-pressed=false]{background:var(--white);color:var(--ink-2);border-color:#767B87}
@@ -70,6 +73,7 @@
 #main .cal-chips{display:flex;gap:3px;justify-content:center}
 #main .cal-chip{width:8px;height:8px;padding:0;border-radius:50%;font-size:0}
 #main .cal-chip.workshop{border-radius:1px}
+#main .cal-chip.training{border-radius:0;clip-path:polygon(50% 0,100% 100%,0 100%)}
 #main .cal-chip.schedule{border-radius:1px;transform:rotate(45deg)}
 #main .cal-extra{display:none}
 }

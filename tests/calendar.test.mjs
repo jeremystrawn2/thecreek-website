@@ -58,6 +58,9 @@ test('labels: set by hand, or worked out from the title', () => {
   assert.equal(labelFor('Workshop: Olympic lifting', '').title, 'Olympic lifting');
   assert.equal(type('Gymnastics clinic'), 'workshop');
   assert.equal(type('No evening classes'), 'schedule');
+  for (const t of ['January Challenge: baseline test', 'January Challenge: retest', 'CrossFit Open prep starts', 'Training: Engine block']) assert.equal(type(t), 'training', t);
+  for (const t of ['The CrossFit Open begins', 'Friday Night Lights: Open workout 27.1', 'Memorial Day Murph']) assert.equal(type(t), 'event', t);
+  assert.equal(type('Row test', 'Type: Training'), 'training');
   assert.equal(type('Closed for Thanksgiving'), 'schedule');
   assert.equal(type('Holiday party'), 'event');
   assert.equal(type('Friday Night Lights', 'Bring food\nType: Schedule change'), 'schedule');

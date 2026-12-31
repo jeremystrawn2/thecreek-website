@@ -2,8 +2,8 @@
    Event text is always inserted as text, never as HTML. Times are Mountain time. */
 (function () {
   var ZONE = 'America/Denver', LIST_SIZE = 8;
-  var LABELS = { event: 'Event', workshop: 'Workshop', schedule: 'Schedule change' };
-  var PLURALS = { event: 'events', workshop: 'workshops', schedule: 'schedule changes' };
+  var LABELS = { event: 'Event', workshop: 'Workshop', training: 'Training', schedule: 'Schedule change' };
+  var PLURALS = { event: 'events', workshop: 'workshops', training: 'training', schedule: 'schedule changes' };
   var $ = function (id) { return document.getElementById(id); };
   var data = null, showAll = false, month = null, picked = null, off = readOff();
 
