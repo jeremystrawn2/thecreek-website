@@ -68,7 +68,7 @@ test('descriptions become text and links; unsafe links are dropped', () => {
   const [e] = parse(['UID:l', 'DTSTART;VALUE=DATE:20270210', 'SUMMARY:Workshop: Rowing', 'DESCRIPTION:Learn to row\\, better.<br>Sign up and pay: <a href="https://www.google.com/url?q=https://ralstoncreekcf.pushpress.com/landing/x&amp\\;sa=D">https://ralstoncreekcf.pushpress.com/landing/x</a><br><a href="javascript:alert(1)">Bad</a>']);
   assert.deepEqual(e.links, [{ url: 'https://ralstoncreekcf.pushpress.com/landing/x', label: 'Sign up and pay' }]);
   assert.equal(e.details, 'Learn to row, better.\nBad');
-  const [s] = parse(['UID:s', 'DTSTART;VALUE=DATE:20270210', 'SUMMARY:X', 'DESCRIPTION:Bring a mat. See https://example.com/a\nhttps://ralstoncreekcf.pushpress.com/b']);
+  const [s] = parse(['UID:s', 'DTSTART;VALUE=DATE:20270210', 'SUMMARY:X', 'DESCRIPTION:Bring a mat. See https://example.com/a\\nhttps://ralstoncreekcf.pushpress.com/b']);
   assert.deepEqual([s.details, s.links[0].label, s.links.length], ['Bring a mat. See https://example.com/a', 'Sign up in PushPress', 1]);
 });
 
