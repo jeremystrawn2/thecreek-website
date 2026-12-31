@@ -43,8 +43,9 @@
   function safeUrl(u) { return /^https?:\/\//i.test(u) ? u : null; }
   function detailText(text) {
     var p = el('p');
-    text.split(/(https?:\/\/[^\s<>"]*[^\s<>".,;:!?)])/i).forEach(function (part, i) {
-      if (i % 2 && safeUrl(part)) { var a = el('a', '', part); a.href = part; p.appendChild(a); }
+    text.split(/(https?:\/\/[^\s<>"]*[^\s<>".,;:!?)]|[\w.+-]+@[\w-]+(?:\.[\w-]+)+)/i).forEach(function (part, i) {
+      var href = i % 2 ? safeUrl(part) || 'mailto:' + part : null;
+      if (href) { var a = el('a', '', part); a.href = href; p.appendChild(a); }
       else p.appendChild(document.createTextNode(part));
     });
     return p;
