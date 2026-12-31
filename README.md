@@ -13,6 +13,10 @@ Hosted on **Cloudflare Pages**. No build step.
 | `public/assets/analytics.js` | Analytics loader. **Off** until a GTM (or GA4 / Meta) ID is pasted in. Only runs on thecreek.fit. |
 | `public/chat/widget.js` | "Ask The Creek" chat bubble. Preview mode until `WORKER_URL` is set. |
 | `public/sitemap.xml`, `public/robots.txt` | Search engine files. |
+| `public/calendar/` | Member events and calendar page. Reads `/api/calendar`. |
+| `functions/api/calendar.js` | Cloudflare Pages Function: reads the Google Calendar feed, returns JSON, caches for 5 minutes, keeps the last good answer. |
+| `lib/` | Feed reader (`calendar-feed.js`) and a copy of [ical.js](https://github.com/kewisch/ical.js) 2.2.1 (MPL 2.0). |
+| `tests/` | `node --test tests/*.mjs` |
 | `chatbot/` | The chat bot's Cloudflare Worker (`worker.js`), D1 schema and instructions. Deployed separately from the site. |
 
 ## Cloudflare Pages settings
