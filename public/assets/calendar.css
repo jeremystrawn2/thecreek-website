@@ -65,3 +65,13 @@
 #main .cal-extra{display:none}
 }
 @media (min-width:701px){#main .cal-chips{display:grid;gap:4px;width:100%}}
+/* Hero photo: members floating the creek. Kept clear of the headline: beside it on wide screens, above it on phones. */
+#main .cal-hero .hero-photo{inset:64px 0 auto;height:290px;-webkit-mask-image:linear-gradient(transparent,#000 12%,#000 65%,transparent);mask-image:linear-gradient(transparent,#000 12%,#000 65%,transparent)}
+#main .cal-hero .hero-photo img{object-position:30% 15%}
+#main .cal-hero .hero-inner{padding-top:320px}
+@media (min-width:600px) and (max-width:899px){#main .cal-hero .hero-photo img{object-position:30% 48%}}
+@media (min-width:900px){
+#main .cal-hero .hero-photo{inset:64px 0 0 42%;height:auto;-webkit-mask-image:linear-gradient(90deg,transparent,#000 30%);mask-image:linear-gradient(90deg,transparent,#000 30%)}
+#main .cal-hero .hero-inner{padding-top:170px}
+#main .cal-hero h1{max-width:6em}
+}
