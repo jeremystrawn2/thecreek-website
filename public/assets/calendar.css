@@ -1,0 +1,67 @@
+/* Member calendar page */
+#main .cal-hero{min-height:0}
+#main .cal-hero .hero-inner{padding-top:150px;padding-bottom:56px}
+#main .cal-hero h1{font-size:clamp(56px,9vw,112px)}
+#main .cal-coming{padding-top:72px;padding-bottom:72px}
+#main .cal-status{padding:28px;border-radius:var(--r);background:var(--mist);display:grid;gap:14px;justify-items:start}
+#main .cal-status h3{font-size:30px}
+#main .cal-note{margin:0 0 24px;padding:14px 18px;border-left:4px solid #B45F00;background:var(--mist)}
+#main .cal-list{list-style:none;margin:0;padding:0}
+#main .cal-event{display:grid;grid-template-columns:132px minmax(0,1fr);gap:8px 32px;padding:28px 0;border-top:2px solid var(--black)}
+#main .cal-date{font:800 24px/1 var(--head);text-transform:uppercase;letter-spacing:.3px}
+#main .cal-date b{display:block;font-size:52px;line-height:.95;color:var(--cobalt);white-space:nowrap}
+#main .cal-body{display:grid;gap:12px;justify-items:start;min-width:0}
+#main .cal-body h3{overflow-wrap:anywhere;font-size:clamp(28px,3.2vw,38px)}
+#main .cal-body p{max-width:68ch;overflow-wrap:anywhere;white-space:pre-line}
+#main .cal-when{font-weight:700}
+#main .cal-tags{display:flex;flex-wrap:wrap;gap:8px}
+#main .cal-label{display:inline-flex;align-items:center;gap:8px;padding:6px 12px;border-radius:999px;font-size:14px;font-weight:700;line-height:1.2;color:var(--white);background:var(--cobalt)}
+#main .cal-label.workshop{background:var(--black)}
+#main .cal-label.schedule{background:#A85500}
+#main .cal-label.now{background:var(--white);color:var(--black);box-shadow:inset 0 0 0 2px var(--black)}
+#main button.btn-outline:not(:hover){background:none}
+#main .cal-more{margin-top:12px}
+#main .cal-month-head{display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between;margin-bottom:24px}
+#main .cal-nav{display:flex;gap:10px}
+#main .cal-nav button{width:52px;height:52px;border-radius:50%;border:2px solid var(--black);background:var(--white);color:var(--black);cursor:pointer;display:grid;place-items:center}
+#main .cal-nav button:hover:not(:disabled){background:var(--black);color:var(--white)}
+#main .cal-nav button:disabled{opacity:.35;cursor:default}
+#main .cal-nav svg{width:20px;height:20px}
+#main .cal-grid{table-layout:fixed;background:var(--white);border:2px solid var(--black);border-collapse:separate;border-spacing:0;border-radius:var(--r-sm);overflow:hidden}
+#main .cal-grid th{padding:10px 8px;font-size:14px;border-bottom:2px solid var(--black)}
+#main .cal-grid td{height:116px;padding:0;vertical-align:top;border-right:1px solid var(--line)}
+#main .cal-grid td:last-child{border-right:0}
+#main .cal-grid tr:last-child td{border-bottom:0}
+#main .cal-grid td.out{background:var(--mist)}
+#main .cal-day{display:flex;flex-direction:column;gap:4px;width:100%;height:100%;min-height:116px;padding:8px;border:0;background:none;font:400 15px/1.3 var(--body);color:var(--ink-2);text-align:left}
+#main button.cal-day{cursor:pointer;color:var(--black)}
+#main button.cal-day:hover{background:var(--cobalt-mist)}
+#main button.cal-day[aria-pressed=true]{box-shadow:inset 0 0 0 3px var(--cobalt)}
+#main button.cal-day:focus-visible{outline-offset:-3px}
+#main .cal-num{display:grid;place-items:center;width:28px;height:28px;border-radius:50%;flex:none}
+#main .today .cal-num{background:var(--cobalt);color:var(--white);font-weight:700}
+#main .cal-chip{display:block;width:100%;padding:3px 6px;border-radius:5px;font-size:13px;line-height:1.25;color:var(--white);background:var(--cobalt);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#main .cal-chip.workshop{background:var(--black)}
+#main .cal-chip.schedule{background:#A85500}
+#main .cal-extra{font-size:13px}
+#main .cal-key{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+#main .cal-picked{margin-top:32px}
+#main .cal-picked>h3{margin-bottom:20px}
+#main .cal-phone .card{align-items:flex-start}
+#main .cal-phone .card h3{font-size:34px}
+@media (max-width:700px){
+#main .cal-coming{padding-top:56px;padding-bottom:56px}
+#main .cal-event{grid-template-columns:1fr;gap:14px}
+#main .cal-date{display:flex;align-items:baseline;gap:8px}
+#main .cal-date b{font-size:40px}
+#main .cal-date .wk{order:-1}
+#main .cal-grid th{padding:8px 0;text-align:center;font-size:13px}
+#main .cal-grid td{height:58px}
+#main .cal-day{min-height:58px;padding:5px 2px;align-items:center;gap:3px}
+#main .cal-chips{display:flex;gap:3px;justify-content:center}
+#main .cal-chip{width:8px;height:8px;padding:0;border-radius:50%;font-size:0}
+#main .cal-chip.workshop{border-radius:1px}
+#main .cal-chip.schedule{border-radius:1px;transform:rotate(45deg)}
+#main .cal-extra{display:none}
+}
+@media (min-width:701px){#main .cal-chips{display:grid;gap:4px;width:100%}}
