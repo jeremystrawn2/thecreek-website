@@ -23,3 +23,9 @@
 }
 #main #form .small a{color:var(--cobalt-tint);display:inline-flex;align-items:center;min-height:44px}
 @media (max-width:700px){#main .reviews.stacked{display:none}}
+
+#main .worries{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));padding-bottom:112px}
+#main .worry{padding:28px;border-radius:var(--r);background:var(--white);border:2px dashed var(--cobalt);display:grid;gap:12px;align-content:start}
+#main .worry h3{font-size:28px}
+#main .worry p{margin:0;color:var(--ink-2)}
+@media (max-width:700px){#main .worries{padding-bottom:80px}}
