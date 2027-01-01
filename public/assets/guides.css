@@ -1,0 +1,25 @@
+/* Guide pages: /arvada-gyms/ and /crossfit-for-beginners/ */
+#main .gym-types th,#main .gym-types td,#main .swaps th,#main .swaps td{vertical-align:top;font-size:16px;line-height:1.5;padding:20px 24px 20px 0}
+#main .gym-types td,#main .swaps td{color:var(--ink-2)}
+#main .gym-types thead th,#main .swaps thead th{border-bottom:2px solid var(--black);padding-bottom:12px}
+#main .gym-types tbody th{font:800 26px/1 var(--head);text-transform:uppercase;width:20%}
+#main .asks{list-style:none;margin:0;padding:0;display:grid;gap:48px 40px;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr))}
+#main .asks li{border-top:2px solid var(--black);padding-top:20px;display:grid;gap:12px;align-content:start}
+#main .asks h3{font-size:32px}
+#main .asks .ours{background:var(--white);border-radius:var(--r-sm);padding:18px 20px}
+#main .asks .ours b{display:block;color:var(--cobalt)}
+#main .fit{gap:16px;border-top:2px solid var(--black);padding-top:20px}
+#main .fit h2{font-size:clamp(36px,4vw,52px)}
+#main .fit .list li+li{margin-top:8px}
+#main .fit .list{line-height:1.5}
+#main .steps{gap:40px}
+#main .steps>div{border-top:2px solid var(--white);padding-top:20px;display:grid;gap:12px;align-content:start}
+@media (max-width:800px){
+#main .gym-types,#main .gym-types tbody,#main .gym-types tr,#main .gym-types th,#main .gym-types td{display:block;width:auto}
+#main .gym-types thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+#main .gym-types tr{border-top:2px solid var(--black);padding:20px 0 28px}
+#main .gym-types tbody th{border:0;padding:0 0 12px;font-size:30px;width:auto}
+#main .gym-types td{border:0;padding:6px 0}
+#main .gym-types td:before{content:attr(data-l);display:block;font-weight:700;color:var(--black)}
+}
+#main .bg-mist .worries{grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr))}
