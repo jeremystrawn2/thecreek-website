@@ -29,3 +29,37 @@
 #main .worry h3{font-size:28px}
 #main .worry p{margin:0;color:var(--ink-2)}
 @media (max-width:700px){#main .worries{padding-bottom:80px}}
+
+/* Homepage "What members say": one lead review beside a group photo, three more below.
+   If you change this file, raise the ?v= on its link in public/index.html. */
+#main .voices-head{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:24px 48px;margin-bottom:48px}
+#main .score{display:inline-flex;align-items:center;gap:16px;color:var(--black);text-decoration:none}
+#main .score b{font:800 72px/.8 var(--head)}
+#main .score>span{display:grid;gap:6px;font-weight:700;font-size:16px;line-height:1.2}
+#main .score .stars{display:inline-flex;gap:3px;color:#F5A300}
+#main .score .stars svg{width:22px;height:22px;fill:currentColor}
+#main .score u{text-decoration-thickness:1px;text-underline-offset:4px}
+#main .score:hover u{text-decoration-thickness:3px}
+#main .voice-lead{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);border-radius:var(--r);overflow:hidden;background:url(../topo-white-faint.svg) center / cover,var(--cobalt);color:var(--white)}
+#main .voice-main{margin:0;padding:clamp(28px,4vw,56px);display:flex;flex-direction:column;justify-content:space-between;gap:40px}
+#main .voice-main blockquote{margin:0;display:grid;gap:28px}
+#main .voice-main p{margin:0;font-size:20px;line-height:1.5}
+#main .voice-main .big{font:800 clamp(44px,5vw,72px)/.95 var(--head);text-transform:uppercase;text-wrap:balance}
+#main .voice-main figcaption{font-size:16px;font-weight:700}
+#main .voice-lead .photo{border-radius:0;min-height:100%}
+#main .voice-lead .photo img{position:absolute;inset:0;object-position:50% 60%}
+#main .voices{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:48px;margin-top:48px}
+#main .voice{margin:0;display:flex;flex-direction:column;gap:16px}
+#main .voice blockquote{margin:0;font-size:20px;line-height:1.45;font-weight:700;color:var(--black);text-wrap:pretty}
+#main .voice figcaption{font-size:15px;color:var(--ink-2)}
+@media (max-width:899px){
+#main .voices-head{margin-bottom:32px}
+#main .score b{font-size:60px}
+#main .voice-lead{grid-template-columns:1fr}
+#main .voice-lead .photo{order:-1;min-height:0;aspect-ratio:3/2}
+#main .voice-main{gap:28px}
+#main .voices{grid-template-columns:1fr;gap:0;margin-top:12px}
+#main .voice{padding:28px 0;gap:10px}
+#main .voice+.voice{border-top:1px solid var(--line)}
+#main .voice:last-child{padding-bottom:0}
+}
