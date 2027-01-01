@@ -7,7 +7,6 @@
 #main .story.flip .story-photo{order:2}
 #main .story-photo{position:sticky;top:120px}
 #main .story-photo .photo{aspect-ratio:4/5}
-#main .story-soon{position:absolute;left:16px;bottom:16px;background:var(--white)}
 #main .story h2{font-size:clamp(40px,4.6vw,64px)}
 #main .story-who{display:grid;gap:4px;margin:24px 0 32px}
 #main .story-who b{font-size:19px}
