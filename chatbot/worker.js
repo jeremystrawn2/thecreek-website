@@ -96,7 +96,7 @@ const KNOWLEDGE_BASE = `
 - Page: /join-our-team/
 
 ## How to start
-- Free week: one week of coached classes at no cost. Fill in the free week form; a coach reaches out to set up the first class and checks in all week. Visitors can also book a free intro (goal-setting session) on the Free week page.
+- Free week: one week of coached classes at no cost. Fill in the free week form; a coach reaches out to set up the first class and checks in all week.
 - No contract on day one. No need to be in shape first; every class is scaled.
 - Bring training clothes, shoes for running and lifting, and a water bottle.
 - After joining, every member starts Basecamp: a 45-day start that sets their True North goal and covers movement, nutrition, recovery and mindset at their own pace.
