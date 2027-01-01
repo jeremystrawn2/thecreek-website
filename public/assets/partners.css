@@ -9,11 +9,12 @@
 #main .biz-list div{display:grid;gap:14px;align-content:start}
 #main .biz-links{display:flex;flex-wrap:wrap;gap:8px 24px}
 #main .biz-links a{font-weight:700}
+#main .biz-owner{font-weight:700}
 #main .biz-offer{font-weight:700}
 #main .biz-list+.open-spot{margin-top:56px}
 #main .open-spot{display:grid;gap:24px}
 #main .open-spot h2{font-size:clamp(56px,9vw,120px);line-height:.88}
-#main .biz-rules{list-style:none;margin:64px 0 0;padding:0;display:grid;gap:40px;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr))}
+#main .biz-rules{list-style:none;margin:64px 0 0;padding:0;display:grid;gap:40px;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr))}
 #main .biz-rules li{border-top:2px solid var(--white);padding-top:20px;display:grid;gap:12px;align-content:start}
 #main .biz-rules h3{font-size:32px}
 #main .biz-form{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:40px 56px;align-items:start}
