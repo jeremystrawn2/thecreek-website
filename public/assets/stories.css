@@ -1,0 +1,27 @@
+/* Member stories page */
+#main .story-head{padding-top:176px;padding-bottom:0}
+#main .story-head h1{font-size:clamp(64px,10vw,136px)}
+#main .story{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:56px;align-items:start}
+#main .story+.story{padding-top:0}
+#main .story.flip{grid-template-columns:minmax(0,6fr) minmax(0,5fr)}
+#main .story.flip .story-photo{order:2}
+#main .story-photo{position:sticky;top:120px}
+#main .story-photo .photo{aspect-ratio:4/5}
+#main .story h2{font-size:clamp(40px,4.6vw,64px)}
+#main .story-who{display:grid;gap:4px;margin:24px 0 32px}
+#main .story-who b{font-size:19px}
+#main .story-who span{color:var(--ink-2)}
+#main .story-part{border-top:2px solid var(--black);padding:20px 0 28px;display:grid;gap:12px}
+#main .story-part h3{font-size:30px}
+#main .story-part p{margin:0;font-size:18px;line-height:1.55;color:var(--ink-2);max-width:62ch}
+@media (max-width:900px){
+#main .story-head{padding-top:136px}
+#main .story,#main .story.flip{grid-template-columns:minmax(0,1fr);gap:32px;padding-top:56px}
+#main .story+.story{padding-top:0}
+#main .story.flip .story-photo{order:0}
+#main .story-photo{position:relative;top:0}
+#main .story-photo .photo{aspect-ratio:4/3}
+}
+/* Member-supplied portrait */
+#main .story-photo .photo.tall{aspect-ratio:4/5}
+#main .story-photo .photo.tall img{width:100%;height:100%;object-fit:cover}
