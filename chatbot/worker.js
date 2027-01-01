@@ -152,6 +152,7 @@ All billed monthly. Every membership starts with a free week.
 - How membership works (Basecamp, Trail Map): /trail-map/
 - Coaches: /coaches/
 - Join our team (coaching jobs, internship, mentorship, study): /join-our-team/
+- Partners, and businesses our members run (current members can list a non-competing business for free): /partners/
 - Contact, directions, hours: /visit/
 `;
 // ========================================================
