@@ -9,6 +9,7 @@
 #main .biz-list div{display:grid;gap:14px;align-content:start}
 #main .biz-links{display:flex;flex-wrap:wrap;gap:8px 24px}
 #main .biz-links a{font-weight:700}
+#main .on-cobalt .biz-links a{color:var(--white)}
 #main .biz-owner{font-weight:700}
 #main .biz-offer{font-weight:700}
 #main .biz-list+.open-spot{margin-top:56px}
